@@ -90,3 +90,9 @@ If you build with Claude Code, the AgriciDaniel skill is what turns this into a 
 🧪 Cloud Potions - Jesse Ellis Director of Corporate Development at BPO Seats
 We run the largest seat-leasing and office provider in the Philippines (have offices in Kenya and Uganda as well) and help companies set up their own offshore teams at raw cost.
 🔗 https://partners.bposeats.com/
+
+━━━━━━━━━━━━━━
+
+📚 Sources I've saved
+
+- [[Obsidian Git setup - Fleeting Notes video]]: step-by-step Git plugin setup from YouTube, with the updates and fixes the video leaves out ([video](https://www.youtube.com/watch?v=5YZz38U20ws))
